@@ -25,8 +25,6 @@ International Conference on Learning Representations (ICLR), 2027
 [\[Project Page\]](https://jeneveuxpas.github.io/REPI/)
 [\[Code (coming soon)\]](https://github.com/Jeneveuxpas/REPI)
 
-<b>Scaffold Then Internalize: Representation Injection for Diffusion Transformers</b>    
-
 
 <b>Delta-Adapter: Scalable Exemplar-Based Image Editing with Single-Pair Supervision</b>    
 *Jiacheng Chen, Songze Li, Han Fu, Baoquan Zhao, Wei Liu, Yanyan Liang, Qing Li,* ***Xudong Mao***&dagger;    
